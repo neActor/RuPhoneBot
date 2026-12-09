@@ -16,7 +16,7 @@
 Требуется **Python 3.11+**.
 
 ```bash
-git clone https://github.com/<ваш-аккаунт>/RuPhoneBot.git
+git clone https://github.com/neActor/RuPhoneBot.git
 cd RuPhoneBot
 
 python3 -m venv .venv
