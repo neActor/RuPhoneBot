@@ -1,0 +1,23 @@
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+
+# Кэш и артефакты сборки
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+# IDE и системные файлы (Windows / macOS)
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

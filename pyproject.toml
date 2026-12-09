@@ -1,0 +1,10 @@
+[project]
+name = "ru-phone-bot"
+version = "1.0.0"
+description = "Telegram-бот для конвертации российских номеров в формат перехода в личные сообщения"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
